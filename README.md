@@ -1,96 +1,102 @@
-# Project Management MERN Web App
+Sofrik Services – Project Management MERN Web App
+📌 About the Project
 
-### About the Project
+Sofrik Services is a full-stack project management web application built using the MERN stack (MongoDB, Express.js, React.js, Node.js).
+The application allows users to register, login, and manage projects efficiently.
+It also includes JWT-based authentication for both users and admins.
 
-This is a full-stack project management web application developed using the MERN stack (MongoDB, Express.js, React.js, Node.js). The app allows users to register, login, and manage projects. It includes authentication using JWT tokens for both users and admins.
+🚀 Features
 
-## Screenshoot
+User registration & login with JWT authentication
 
-### 1)Login Page
+Secure role-based access (Admin & User)
 
-![Image](https://github.com/Hanzalashaik/project-management-mern/blob/main/client/public/login%20.png "Image")
+Project creation, updating, and management
 
-### 2)DashBoard
+Profile management
 
-![Image](https://github.com/Hanzalashaik/project-management-mern/blob/main/client/public/dashboard.png "Image")
+Responsive UI built with React
 
-### 3)User Page
+Backend API using Express & MongoDB
 
-![Image](https://github.com/Hanzalashaik/project-management-mern/blob/main/client/public/user%20page.png "Image")
+🖼 Screenshots
+🔑 Login Page
 
-### 4)profile Page
+📊 Dashboard
 
-![Image](https://github.com/Hanzalashaik/project-management-mern/blob/main/client/public/profile.png "Image")
+👥 User Page
 
-## Usage
+👤 Profile Page
 
-### To Install and Test
+⚙️ Installation & Setup
 
-```bash
-git clone git@github.com:Hanzalashaik/project-management-mern.git
-cd project-management-mern
-```
+Clone the repository:
 
-```bash
-# Install server dependencies
+git clone https://github.com/surjeetkumar8006/Sofrik-Services.git
+cd Sofrik-Services
+
+1️⃣ Install server dependencies
 cd server
 npm install
 
-# Install client dependencies
+2️⃣ Install client dependencies
 cd ../client
 npm install
 
-```
+3️⃣ Run the app
 
-```bash
-# Start the server
+Start the server:
+
 cd ../server
-nodemon app.js
+npm run dev
 
-# Start the client
+
+Start the client:
+
 cd ../client
 npm run dev
 
-```
+📂 Tech Stack
 
-### Install dependencies for the basic setup: </h4>
+Frontend: React.js, Tailwind CSS / CSS
 
-### Dev Dependencies
+Backend: Node.js, Express.js
 
-```bash
-npm i -D nodemon
-```
+Database: MongoDB (Mongoose ODM)
 
-### Dependencies
+Authentication: JWT (JSON Web Tokens)
 
-```bash
-npm i config
-```
+📜 Scripts
 
-<h4> Integrate a new script </h4>
+Add "type": "module" in package.json for ES Modules.
 
-- Add "type" : "module"
-- Change "script" :{ "dev": "nodemon app.js"}
+Example package.json:
 
-```bash
 {
-  "name": "Book-Store-API",
+  "name": "sofrik-services",
   "version": "1.0.0",
-  "description": "",
   "main": "app.js",
-  "type" : "module",
+  "type": "module",
   "scripts": {
     "dev": "nodemon app.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
     "nodemon": "^2.0.15"
   },
   "dependencies": {
-    "express": "^4.17.3"
+    "express": "^4.17.3",
+    "mongoose": "^7.0.0",
+    "config": "^3.3.6",
+    "jsonwebtoken": "^9.0.0"
   }
 }
 
+<<<<<<< HEAD
 ```
+=======
+🔗 Links
+
+GitHub Repo: Sofrik Services
+
+Author: Surjeet Kumar
+>>>>>>> 3d2bc58 (compelete)
